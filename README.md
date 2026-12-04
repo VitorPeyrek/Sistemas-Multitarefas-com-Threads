@@ -20,15 +20,3 @@ As operações de E/S são simuladas com `time.sleep()`. Cada tarefa roda de dua
 ```bash
 python pratica1_multitarefas.py
 ```
-
-Para alternar entre os cenários, edite a lista `TAREFAS`: use as 3 primeiras tarefas para o Cenário 1 e as 5 para o Cenário 2.
-
-## Capturas de tela
-
-Cenário 1 (3 tarefas):
-
-![Cenário 1](imagens/figura1_cenario1.png)
-
-Cenário 2 (5 tarefas):
-
-![Cenário 2](imagens/figura2_cenario2.png)

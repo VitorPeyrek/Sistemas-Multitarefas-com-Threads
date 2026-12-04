@@ -14,9 +14,3 @@ As operações de E/S são simuladas com `time.sleep()`. Cada tarefa roda de dua
 |---|---|---|---|---|
 | 1 (original) | 3 | 4,50 s | 2,00 s | 2,25x |
 | 2 (ampliado) | 5 | 9,70 s | 2,70 s | 3,59x |
-
-## Como executar
-
-```bash
-python pratica1_multitarefas.py
-```
